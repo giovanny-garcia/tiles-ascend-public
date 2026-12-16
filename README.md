@@ -10,4 +10,6 @@ I'm building a Discord Activity where two friends can play Versus in a voice cal
 
 Made by Giovanny at Petal Gear Games.
 
-[Terms of Service](https://giovanny-garcia.github.io/tiles-ascend-public/terms/)
+[Terms of Service](https://giovanny-garcia.github.io/tiles-ascend-public/terms/) · [Privacy Policy](https://giovanny-garcia.github.io/tiles-ascend-public/privacy/)
+
+Official support and privacy requests go to [tilesascend@gmail.com](mailto:tilesascend@gmail.com).
