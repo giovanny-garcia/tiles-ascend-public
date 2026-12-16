@@ -9,3 +9,5 @@ Swap tiles, chain matches, and keep the rising stack from reaching the ceiling. 
 I'm building a Discord Activity where two friends can play Versus in a voice call and hit rematch. Discord playtesting is underway.
 
 Made by Giovanny at Petal Gear Games.
+
+[Terms of Service](https://giovanny-garcia.github.io/tiles-ascend-public/terms/)
