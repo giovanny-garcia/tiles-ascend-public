@@ -21,4 +21,6 @@ The game and its original art, music, and software belong to their respective ri
 
 Features may change as development continues. Maintenance and updates can interrupt play. Petal Gear Games may restrict access or remove submitted content when reasonably needed to enforce these terms, protect players, or keep the service working. You keep the rights you have under applicable law.
 
+For support, email [tilesascend@gmail.com](mailto:tilesascend@gmail.com). See the [Privacy Policy](../privacy/) for information about game data and privacy requests.
+
 [Back to Tiles Ascend!](../)
